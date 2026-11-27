@@ -18,7 +18,7 @@ I enjoy improving my coding skills step by step and understanding how technology
 **Specialization:** IoT & Cybersecurity with Blockchain Technology  
 
 📅 **Duration:** 2025 – 2029  
-📊 **Current CGPA:** 9.37
+📊 **Current CGPA:** 9.25
 
 ---
 ---
