@@ -14,7 +14,7 @@ I enjoy improving my coding skills step by step and understanding how technology
 ## 🎓 Education
 
 🎓 **C.V Raman College of Engineering**  
-**Bachelor of Technology (B.Tech)**  
+**Bachelor of Technology (B.Tech)-COMPUTER SCIENCE ENGINEERING**  
 **Specialization:** IoT & Cybersecurity with Blockchain Technology  
 
 📅 **Duration:** 2025 – 2029  
