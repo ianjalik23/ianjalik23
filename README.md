@@ -95,13 +95,13 @@ I enjoy improving my coding skills step by step and understanding how technology
 - Data Structures & Algorithms  
 - Programming fundamentals  
 - Artificial Intelligence & Machine Learning basics  
-- Real-world project development  
-
+- Real-world project development
 ---
 
 ## 🚀 Goals
 
-- Strengthen problem-solving skills through coding practice  
+- Strengthen problem-solving skills through coding practice
+- Strengthen Dsa problem-solving ability 
 - Build real-world development projects  
 - Explore AI/ML and cybersecurity  
 - Collaborate with other developers and learn together  
